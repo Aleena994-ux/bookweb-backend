@@ -1,0 +1,19 @@
+{
+  "todos": [
+    {
+      "id": "0357",
+      "title": "Write a journal",
+      "completed": false
+    },
+    {
+      "title": "Go for a walk 10min",
+      "completed": false,
+      "id": "1312"
+    },
+    {
+      "id": "4fe3",
+      "title": "Editing",
+      "completed": true
+    }
+  ]
+}
